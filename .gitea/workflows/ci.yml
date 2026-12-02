@@ -87,6 +87,14 @@ jobs:
     container: catthehacker/ubuntu:act-latest
     steps:
       - uses: actions/checkout@v4
+      # Le contrôle de l'org zUrp-Astronomics, collé depuis readme-kit/member-check.yml du dépôt
+      # zUrp-Astronomics/.github. La ligne de commande du step ne s'édite JAMAIS : le build du site
+      # la cherche telle quelle dans ce fichier. Le step échoue si le contrôle trouve une erreur ;
+      # s'il ne peut pas récupérer le contrôle, il avertit « NO CHECK RAN » et passe.
+      - name: Check of zUrp-Astronomics
+        run: |
+          node --version
+          node --input-type=module -e 'import{mkdtempSync as m,writeFileSync as w}from"node:fs";import{tmpdir as t}from"node:os";import{join as j}from"node:path";import{spawnSync as s}from"node:child_process";const u="https://raw.githubusercontent.com/zUrp-Astronomics/.github/HEAD/readme-kit/check/",f=["member-check.mjs","zurp-o-matic.yml"],d=m(j(t(),"member-check-"));try{for(const n of f){const r=await fetch(u+n,{signal:AbortSignal.timeout(60000)});if(!r.ok)throw Error("HTTP "+r.status+" for "+u+n);w(j(d,n),Buffer.from(await r.arrayBuffer()))}}catch(e){console.log("::warning title=zurp-o-matic::NO CHECK RAN - the check of the organisation could not be fetched from "+u+" ("+(e.cause?.code??e.cause?.message??e.message)+") - this step passes without it");process.exit(0)}const g=process.env.GITHUB_REPOSITORY;process.exit(s(process.execPath,[j(d,f[0]),"--config",j(d,f[1]),...(g?["--repo",g.split("/").pop()]:[])],{stdio:"inherit"}).status??1)'
       - name: Le rail répond
         run: |
           echo "CI: le push a atteint la forge, la forge a dispatché, le runner exécute."
