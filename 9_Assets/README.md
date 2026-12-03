@@ -10,7 +10,7 @@ all its products.
 | `kraken.webp` | the poster, 1254 × 1254 | the website, the README header |
 | `kraken-3d.webp` | the board, 3D view | the README |
 
-Images here are WebP copies sized for display. Their full-size originals stay where they are produced: `1_Board/Kraken_2-view_3D.png`.
+Images here are WebP copies sized for display. Their full-size originals stay where they are produced: `1_Board/Kraken-v0.1_2-view_3D.png`.
 
 The sheet is read and checked by the website at each build: its format is described in
 [`content/README.md`](https://github.com/zUrp-Astronomics/zurp-astronomics.github.io/blob/main/content/README.md)
