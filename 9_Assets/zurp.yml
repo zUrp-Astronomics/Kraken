@@ -8,29 +8,54 @@
 # README n'entre pas ici avant d'y être.
 
 name: Kraken
-tagline: >-
-  A powerbox the size of a Raspberry Pi: 250 W in, six USB ports and six switchable power outputs
-  for the whole imaging rig.
+tagline:
+  fr: >-
+    Une powerbox de la taille d'un Raspberry Pi : 250 W en entrée, six ports USB et six sorties
+    d'alimentation commutables pour tout l'équipement d'imagerie.
+  en: >-
+    A powerbox the size of a Raspberry Pi: 250 W in, six USB ports and six switchable power outputs
+    for the whole imaging rig.
 slogan: Power to the people
-category: Powerbox
+category:
+  fr: Powerbox
+  en: Powerbox
 section: gadgets          # mounts | cameras | gadgets | future
 status: wip               # wip | future | released — décidé par l'humain
 
 description:
-  - >-
-    Kraken is a small but efficient powerbox for astronomy setups. Its 85 × 56 mm board is the
-    size of a Raspberry Pi, in a 90 × 60 × 24 mm case. Power comes in on an XT60 connector,
-    12 V / 20 A, 250 W max; an ESP32 sits on board, with an external temperature and humidity
-    sensor on a jack.
-  - >-
-    Host connection: USB 3 type-B. USB ports: two USB 3 (2.5 A), three USB 2 (2.5 A) and one
-    USB 2 (5 A). Power outputs: two 12 V / 3 A on/off DC barrels, two controllable DC
-    barrels at 12 V / 3 A or adjustable 3–10 V / 4 A, and two controllable power-only USB ports
-    adjustable 1–5 V / 2 A. Work in progress, not validated yet: don't build it.
+  fr:
+    - >-
+      Kraken est une powerbox petite mais efficace pour les installations d'astronomie. Sa carte de
+      85 × 56 mm a la taille d'un Raspberry Pi, dans un boîtier de 90 × 60 × 24 mm. L'alimentation
+      arrive par un connecteur XT60, 12 V / 20 A, 250 W max ; un ESP32 est embarqué sur la carte,
+      avec une sonde externe de température et d'humidité sur un jack.
+    - >-
+      Liaison avec l'hôte : USB 3 type-B. Ports USB : deux USB 3 (2,5 A), trois USB 2 (2,5 A) et
+      un USB 2 (5 A). Sorties d'alimentation : deux prises DC 12 V / 3 A marche/arrêt, deux prises
+      DC pilotables en 12 V / 3 A ou réglables 3–10 V / 4 A, et deux ports USB pilotables,
+      alimentation seule, réglables 1–5 V / 2 A. En cours de développement, pas encore validé : ne
+      le fabriquez pas.
+  en:
+    - >-
+      Kraken is a small but efficient powerbox for astronomy setups. Its 85 × 56 mm board is the
+      size of a Raspberry Pi, in a 90 × 60 × 24 mm case. Power comes in on an XT60 connector,
+      12 V / 20 A, 250 W max; an ESP32 sits on board, with an external temperature and humidity
+      sensor on a jack.
+    - >-
+      Host connection: USB 3 type-B. USB ports: two USB 3 (2.5 A), three USB 2 (2.5 A) and one
+      USB 2 (5 A). Power outputs: two 12 V / 3 A on/off DC barrels, two controllable DC
+      barrels at 12 V / 3 A or adjustable 3–10 V / 4 A, and two controllable power-only USB ports
+      adjustable 1–5 V / 2 A. Work in progress, not validated yet: don't build it.
 
 poster: kraken.webp       # à côté de cette fiche — l'affiche série 2 (1254 × 1254)
-posterAlt: >-
-  Kraken poster on a worn, chipped cream plate: a teal-plated mechanical kraken with a golden eye
-  coils its riveted tentacles, lined with steel suckers, out of crashing waves in front of the full
-  moon, teal rays and blueprint sketches, above the slogan “Power to the people”.
+posterAlt:
+  fr: >-
+    Affiche de Kraken sur une plaque crème usée et écaillée : un kraken mécanique plaqué bleu
+    canard, à l'œil doré, enroule ses tentacules rivetés, garnis de ventouses d'acier, hors de
+    vagues déferlantes devant la pleine lune, des rayons bleu canard et des croquis de plans,
+    au-dessus du slogan « Power to the people ».
+  en: >-
+    Kraken poster on a worn, chipped cream plate: a teal-plated mechanical kraken with a golden eye
+    coils its riveted tentacles, lined with steel suckers, out of crashing waves in front of the full
+    moon, teal rays and blueprint sketches, above the slogan “Power to the people”.
 accent: '#0d7268'         # couleur des rayons de l'affiche
